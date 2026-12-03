@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+backend/.env
+backend/client_secret.json
+backend/token.json
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated videos and private history
+output/*.mp4
+backend/history.json
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Private credentials
+backend/.env
+backend/token.json
+backend/client_secret.json
+
+# Private history and generated videos
+backend/history.json
+output/
